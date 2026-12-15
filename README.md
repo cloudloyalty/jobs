@@ -7,10 +7,10 @@
 
 #### Сейчас ищем:
 - [СРМ-маркетолог](crm.md)
+- [Senior Backend Engineer (ML/AI)](backend.md)
+- [Senior Frontend-разработчик React + TypeScript](frontend.md)
 
 #### В архиве:
-- [Middle/Senior Frontend Developer React (удалёнка)](frontend.md)
-- [Middle/Senior Backend Developer PHP (удалёнка)](backend.md)
 - [CMO / Директор по маркетингу (IT/SaaS для B2B)](cmo.md)
 - [Аккаунт-менеджер/ Customer success manager](acct_manager.md)
 - [Менеджер по продажам в IT](sales_manager.md)
